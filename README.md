@@ -53,5 +53,5 @@ El recorrido completo está en [quickstart.md](specs/001-imagen-fija/quickstart.
 | `calibracion/` | Una fila por foto de calibración medida (`medidas.csv`). |
 | `noteveo/`, `tests/` | La herramienta y sus pruebas, que usan escenas sintéticas, nunca fotos de casa. |
 | `docs/` | Medidas de la tele y notas. |
-| `scripts/` | Scripts comunes que vienen de `.agent` (CI, deuda técnica, secretos). |
+| `scripts/` | Scripts comunes que vienen de `.agent` (deuda técnica, secretos). |
 | `specs/` | Una especificación por entregable (metodología [GitHub Spec Kit](https://github.com/github/spec-kit)). |
